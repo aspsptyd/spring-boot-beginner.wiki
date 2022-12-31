@@ -24,3 +24,18 @@ Sesuaikan project seperti tampak pada gambar diatas, Jika sudah klik Next
 <img width="907" alt="Screen Shot 2022-12-31 at 07 59 17" src="https://user-images.githubusercontent.com/98740335/210120318-a36a7704-27bf-46e1-9b66-aa7faa271cbb.png">
 
 Install plugin Sring Web seperti gambar diatas, lalu kemudian klik Create
+
+## Menjalankan Project Spring Boot
+Untuk menjalankannya cukup dengan klik pada bagian ini
+
+<img width="1049" alt="Screen Shot 2022-12-31 at 08 00 57" src="https://user-images.githubusercontent.com/98740335/210120382-4a6a5325-2c5c-42b6-8ccb-ea98c5a91edd.png">
+
+Tunggu beberapa saat sampai project berjalan
+
+<img width="1587" alt="Screen Shot 2022-12-31 at 08 03 13" src="https://user-images.githubusercontent.com/98740335/210120436-d5b80af1-5cd8-45f9-994c-1e66d1b465bc.png">
+
+Jika sudah berjalan seperti diatas, kita coba cek di web browser kita dengan mengakses http://localhost:8080/
+
+<img width="1587" alt="Screen Shot 2022-12-31 at 08 04 07" src="https://user-images.githubusercontent.com/98740335/210120463-817567b1-26ba-41a4-b71d-de046c1c19ed.png">
+
+Jika sudah tampak seperti diatas, artinya sudah berhasil, dan let's get started!
